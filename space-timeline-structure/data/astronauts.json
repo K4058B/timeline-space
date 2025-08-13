@@ -1,0 +1,7 @@
+[
+  { "name": "Juri Gagarin", "year": 1961, "agency": "UdSSR" },
+  { "name": "Valentina Tereschkowa", "year": 1963, "agency": "UdSSR" },
+  { "name": "Neil Armstrong", "year": 1969, "agency": "NASA" },
+  { "name": "Yang Liwei", "year": 2003, "agency": "CNSA" },
+  { "name": "Christer Fuglesang", "year": 2006, "agency": "ESA" }
+]

@@ -1,0 +1,11 @@
+[
+  { "country": "USA (NASA)", "budget": 68.0, "year": 2025, "note": "Führend in bemannter Raumfahrt, Artemis, Mars" },
+  { "country": "China (CNSA)", "budget": 14.0, "year": 2025, "note": "Mond & Mars, Tiangong, bemannte Pläne" },
+  { "country": "Frankreich (CNES)", "budget": 4.0, "year": 2025, "note": "Größter ESA-Beitragszahler, Erdbeobachtung, Träger" },
+  { "country": "Deutschland (DLR)", "budget": 2.53, "year": 2025, "note": "Erdfernerkundung, Technologie, ESA-Beteiligung" },
+  { "country": "Russland (Roscosmos)", "budget": 3.0, "year": 2025, "note": "ISS-Beteiligung, ROS-Planung" },
+  { "country": "Indien (ISRO)", "budget": 1.5, "year": 2025, "note": "Mond & Mars, bemannte Pläne, eigene Station" },
+  { "country": "Japan (JAXA)", "budget": 1.1, "year": 2025, "note": "ISS, Mond & Mars (MMX)" },
+  { "country": "Europäische Union (ESA)", "budget": 7.68, "year": 2025, "note": "Ariane 6, Galileo, Copernicus" },
+  { "country": "Südkorea (KARI)", "budget": 0.6, "year": 2025, "note": "Mondpläne, Satellitentechnologie" }
+]

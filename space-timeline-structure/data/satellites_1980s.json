@@ -1,0 +1,12 @@
+{
+  "total": 1200,
+  "countries": [
+    { "name": "USA",      "code": "USA", "count": 420, "orbits": { "LEO": 0.70, "MEO": 0.10, "GEO": 0.20 } },
+    { "name": "UdSSR",    "code": "SUN", "count": 520, "orbits": { "LEO": 0.75, "MEO": 0.05, "GEO": 0.20 } },
+    { "name": "Europa/ESA", "code": "ESA", "count": 90,  "orbits": { "LEO": 0.50, "MEO": 0.10, "GEO": 0.40 } },
+    { "name": "Japan",    "code": "JPN", "count": 40,  "orbits": { "LEO": 0.55, "MEO": 0.05, "GEO": 0.40 } },
+    { "name": "Indien",   "code": "IND", "count": 15,  "orbits": { "LEO": 0.70, "MEO": 0.05, "GEO": 0.25 } },
+    { "name": "Südkorea", "code": "KOR", "count": 5,   "orbits": { "LEO": 0.80, "MEO": 0.00, "GEO": 0.20 } },
+    { "name": "Sonstige", "code": "OTH", "count": 110, "orbits": { "LEO": 0.60, "MEO": 0.10, "GEO": 0.30 } }
+  ]
+}
