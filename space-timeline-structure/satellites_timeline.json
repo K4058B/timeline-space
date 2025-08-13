@@ -1,0 +1,49 @@
+[
+  { "year": 1957, "items": [
+    { "name": "Sputnik 1", "agency": "UdSSR", "desc": "Erster künstlicher Satellit" },
+    { "name": "Sputnik 2", "agency": "UdSSR", "desc": "Erster Satellit mit Lebewesen (Laika)" }
+  ]},
+  { "year": 1958, "items": [
+    { "name": "Explorer 1", "agency": "USA", "desc": "Entdeckung der Van-Allen-Gürtel" },
+    { "name": "Vanguard 1", "agency": "USA", "desc": "Erster solarbetriebener Satellit; ältester noch im Orbit" }
+  ]},
+  { "year": 1959, "items": [
+    { "name": "Luna 2", "agency": "UdSSR", "desc": "Erste harte Mondlandung" },
+    { "name": "Explorer 6", "agency": "USA", "desc": "Erstes Foto der Erde aus dem All" }
+  ]},
+  { "year": 1960, "items": [
+    { "name": "TIROS 1", "agency": "USA", "desc": "Erster Wettersatellit" },
+    { "name": "Echo 1", "agency": "USA", "desc": "Passiver Kommunikationssatellit (Experiment)" }
+  ]},
+  { "year": 1961, "items": [
+    { "name": "Vostok 1", "agency": "UdSSR", "desc": "Erster bemannter Flug (Gagarin)" }
+  ]},
+  { "year": 1962, "items": [
+    { "name": "Telstar 1", "agency": "USA", "desc": "Erster kommerzieller Kommunikationssatellit" },
+    { "name": "Ariel 1", "agency": "UK/USA", "desc": "Erster internationaler Satellit (Röntgenastronomie)" }
+  ]},
+  { "year": 1965, "items": [
+    { "name": "Astérix", "agency": "Frankreich", "desc": "Erster französischer Satellit (Start von Algerien)" }
+  ]},
+  { "year": 1970, "items": [
+    { "name": "Luna 16", "agency": "UdSSR", "desc": "Erste unbemannte Rückführung von Mondproben" }
+  ]},
+  { "year": 1971, "items": [
+    { "name": "Prospero", "agency": "UK", "desc": "Letzter britischer Satellit mit eigener Trägerrakete" }
+  ]},
+  { "year": 1972, "items": [
+    { "name": "Landsat 1", "agency": "USA", "desc": "Beginn der längsten Erdbeobachtungsmission" }
+  ]},
+  { "year": 1979, "items": [
+    { "name": "Ariane 1", "agency": "ESA", "desc": "Erste europäische Trägerrakete" }
+  ]},
+  { "year": 1990, "items": [
+    { "name": "Hubble", "agency": "NASA/ESA", "desc": "Revolutionierte die Astronomie" }
+  ]},
+  { "year": 2000, "items": [
+    { "name": "ISS – Erste Langzeitbesatzung", "agency": "International", "desc": "Beginn der kontinuierlichen bemannten Präsenz im All" }
+  ]},
+  { "year": 2012, "items": [
+    { "name": "Falcon 9", "agency": "SpaceX", "desc": "Wegbereiter wiederverwendbarer Raketen" }
+  ]}
+]
